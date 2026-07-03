@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\view\\productospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:view\\productospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\view\\editproductpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:view\\editproductpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\view\\editproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:view\\editproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\data\\appcontextfactory .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:data\\appcontextfactory .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|e:\\vs project\\programacion disp moviles\\crudmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7A2B1B-7567-465A-BB3D-6E6FD7182B7E}|CRUDMaui.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductosPage.xaml.cs",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\ProductosPage.xaml.cs",
+              "RelativeDocumentMoniker": "View\\ProductosPage.xaml.cs",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\ProductosPage.xaml.cs",
+              "RelativeToolTip": "View\\ProductosPage.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:03:36.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditProductPage.xaml.cs",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\EditProductPage.xaml.cs",
+              "RelativeDocumentMoniker": "View\\EditProductPage.xaml.cs",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\EditProductPage.xaml.cs",
+              "RelativeToolTip": "View\\EditProductPage.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:00:36.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditProductPage.xaml",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\EditProductPage.xaml",
+              "RelativeDocumentMoniker": "View\\EditProductPage.xaml",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\View\\EditProductPage.xaml",
+              "RelativeToolTip": "View\\EditProductPage.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T01:00:29.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appContextFactory .cs",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\Data\\appContextFactory .cs",
+              "RelativeDocumentMoniker": "Data\\appContextFactory .cs",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\Data\\appContextFactory .cs",
+              "RelativeToolTip": "Data\\appContextFactory .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T00:59:32.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T00:58:57.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "E:\\VS Project\\Programacion disp moviles\\CRUDMaui\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T00:57:52.77Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
